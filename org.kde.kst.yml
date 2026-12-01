@@ -111,3 +111,4 @@ modules:
           type: anitya
           project-id: 379732
           url-template: https://invent.kde.org/graphics/kst-plot/-/archive/$version/kst-plot-$version.tar.gz
+          is-main-source: true
