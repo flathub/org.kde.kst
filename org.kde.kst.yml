@@ -25,8 +25,8 @@ modules:
   - name: gsl
     sources:
       - type: archive
-        url: https://ftpmirror.gnu.org/gsl/gsl-2.8.tar.gz
-        sha256: 6a99eeed15632c6354895b1dd542ed5a855c0f15d9ad1326c6fe2b2c9e423190
+        url: https://ftpmirror.gnu.org/gsl/gsl-2.9.tar.gz
+        sha256: 9af74cd9f2dde82f36eb9bab12b6c56e408f2f635f56e0b117cb29ba6dd1b31e
         x-checker-data:
           type: anitya
           project-id: 1267
@@ -105,8 +105,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://invent.kde.org/graphics/kst-plot/-/archive/3.1.0/kst-plot-3.1.0.tar.gz
-        sha256: bb2671676f0d432d0b34751ea708a869e2e42b1bb1b9e186d960aaee48cd43d3
+        url: https://invent.kde.org/graphics/kst-plot/-/archive/3.1.1/kst-plot-3.1.1.tar.gz
+        sha256: 6bd0fd7259d96ebdb5a269a593c5c92c7b4fa8b3ed0d23b9232d788f37160bee
         x-checker-data:
           type: anitya
           project-id: 379732
