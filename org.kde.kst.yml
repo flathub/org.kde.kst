@@ -25,8 +25,8 @@ modules:
   - name: gsl
     sources:
       - type: archive
-        url: https://ftpmirror.gnu.org/gsl/gsl-2.8.tar.gz
-        sha256: 6a99eeed15632c6354895b1dd542ed5a855c0f15d9ad1326c6fe2b2c9e423190
+        url: https://ftpmirror.gnu.org/gsl/gsl-2.9.tar.gz
+        sha256: 9af74cd9f2dde82f36eb9bab12b6c56e408f2f635f56e0b117cb29ba6dd1b31e
         x-checker-data:
           type: anitya
           project-id: 1267
@@ -74,8 +74,8 @@ modules:
       - -DBUILD_STATIC_LIBS=OFF
     sources:
       - type: archive
-        url: https://github.com/HDFGroup/hdf5/archive/refs/tags/2.1.1.tar.gz
-        sha256: 5849ed7a81be6bc84ff8aa65dd966430adf0daf71e6bcb734b7a37474f92c859
+        url: https://github.com/HDFGroup/hdf5/releases/download/2.3.0/hdf5-2.3.0.tar.gz
+        sha256: cd462ef0578927ae75f9e010a806b0dd28f19152db2abf6919cb94f9d5b9b8b0
         x-checker-data:
           type: anitya
           project-id: 1303
@@ -105,8 +105,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://invent.kde.org/graphics/kst-plot/-/archive/3.1.0/kst-plot-3.1.0.tar.gz
-        sha256: bb2671676f0d432d0b34751ea708a869e2e42b1bb1b9e186d960aaee48cd43d3
+        url: https://invent.kde.org/graphics/kst-plot/-/archive/3.2.0/kst-plot-3.2.0.tar.gz
+        sha256: 81f9b6e695c0a9f1b7e790eb9a2f058767167b759a672e7368746dbf306923c6
         x-checker-data:
           type: anitya
           project-id: 379732
