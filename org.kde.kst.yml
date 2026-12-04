@@ -106,8 +106,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://invent.kde.org/graphics/kst-plot/-/archive/3.1.1/kst-plot-3.1.1.tar.gz
-        sha256: 6bd0fd7259d96ebdb5a269a593c5c92c7b4fa8b3ed0d23b9232d788f37160bee
+        url: https://invent.kde.org/graphics/kst-plot/-/archive/3.2.1/kst-plot-3.2.1.tar.gz
+        sha256: 2aac5a5fa074255b6fdeba4ae9ade5af5febdd43bf78075e7969a894a6aad412
         x-checker-data:
           type: anitya
           project-id: 379732
