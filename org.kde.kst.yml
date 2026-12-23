@@ -35,8 +35,8 @@ modules:
   - name: cfitsio
     sources:
       - type: archive
-        url: https://heasarc.gsfc.nasa.gov/FTP/software/fitsio/c/cfitsio-4.7.0.tar.gz
-        sha256: ce573bbea8e75b429f8c3d3e86498741ba3dc9628a1530d2f65268397ad059e8
+        url: https://heasarc.gsfc.nasa.gov/FTP/software/fitsio/c/cfitsio-4.8.0.tar.gz
+        sha256: eaf067d2df06a8d46da0041d2e57328b259c6de67d97dc4764081b013760cd73
         x-checker-data:
           type: anitya
           project-id: 270
@@ -106,8 +106,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://invent.kde.org/graphics/kst-plot/-/archive/3.2.1/kst-plot-3.2.1.tar.gz
-        sha256: 2aac5a5fa074255b6fdeba4ae9ade5af5febdd43bf78075e7969a894a6aad412
+        url: https://invent.kde.org/graphics/kst-plot/-/archive/3.3.0/kst-plot-3.3.0.tar.gz
+        sha256: 5aba7ba009d354b9457f6d65d056f248eca9c728ede14d8f625e0a3099340784
         x-checker-data:
           type: anitya
           project-id: 379732
